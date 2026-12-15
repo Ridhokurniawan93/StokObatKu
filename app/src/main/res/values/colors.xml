@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stitch Primary Palette -->
+    <color name="primary_green">#00652C</color>
+    <color name="primary_green_dark">#003916</color>
+    <color name="primary_green_container">#15803D</color>
+
+    <color name="bg_color">#F6FBF2</color>
+    <color name="surface_lowest">#FFFFFF</color>
+    <color name="surface_low">#F0F5EC</color>
+    <color name="surface_container">#EAEFE6</color>
+    <color name="surface_container_high">#E4EAE1</color>
+    <color name="surface_variant">#DAE6D7</color>
+
+    <color name="text_primary">#181D17</color>
+    <color name="text_secondary">#3F493F</color>
+    <color name="card_stroke">#BECABC</color>
+
+    <!-- Stat Cards Colors (Stitch) -->
+    <color name="stat_green_bg">#DCFCE7</color>
+    <color name="stat_green_fg">#14532D</color>
+    <color name="stat_green_accent">#16A34A</color>
+
+    <color name="stat_teal_bg">#CCFBF1</color>
+    <color name="stat_teal_fg">#134E4A</color>
+    <color name="stat_teal_accent">#0D9488</color>
+
+    <color name="stat_amber_bg">#FEF3C7</color>
+    <color name="stat_amber_fg">#78350F</color>
+    <color name="stat_amber_accent">#D97706</color>
+
+    <color name="stat_red_bg">#FEE2E2</color>
+    <color name="stat_red_fg">#7F1D1D</color>
+    <color name="stat_red_accent">#DC2626</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="warning_red">#DC2626</color>
+    <color name="light_red">#FEE2E2</color>
+    <color name="light_green">#DCFCE7</color>
+    <color name="gray_light">#EAEFE6</color>
+    <color name="status_masuk">#14532D</color>
+    <color name="status_keluar">#7F1D1D</color>
+</resources>

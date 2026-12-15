@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+  <!-- Background Herbal -->
+  <path
+      android:fillColor="#E8F5E9"
+      android:pathData="M10,10h80v80h-80z"/>
+  <!-- Sachet Body -->
+  <path
+      android:fillColor="#2E7D32"
+      android:pathData="M20,15h60v70h-60z"/>
+  <!-- Yellow Label Stripe -->
+  <path
+      android:fillColor="#FBC02D"
+      android:pathData="M20,35h60v30h-60z"/>
+  <!-- Leaf Symbol -->
+  <path
+      android:fillColor="#2E7D32"
+      android:pathData="M50,42 C60,42 62,52 62,58 C52,58 48,50 48,50 C48,50 42,56 38,54 C38,48 44,42 50,42 Z"/>
+</vector>

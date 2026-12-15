@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+  <!-- Background Card -->
+  <path
+      android:fillColor="#FFEBEE"
+      android:pathData="M10,10h80v80h-80z"/>
+  <!-- Bodrex Strip Box -->
+  <path
+      android:fillColor="#D32F2F"
+      android:pathData="M18,18h64v64h-64z"/>
+  <!-- Yellow Accent -->
+  <path
+      android:fillColor="#FBC02D"
+      android:pathData="M18,18h64v20h-64z"/>
+  <!-- Tablet Circles -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M36,56m-10,0a10,10 0 1,0 20,0a10,10 0 1,0 -20,0"/>
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M64,56m-10,0a10,10 0 1,0 20,0a10,10 0 1,0 -20,0"/>
+</vector>

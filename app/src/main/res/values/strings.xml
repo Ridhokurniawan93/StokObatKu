@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StokObatKu</string>
+    <string name="login_title">StokObatKu</string>
+    <string name="login_subtitle">Sistem Inventaris Stok Obat &amp; Suplemen</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="data_obat">Data Obat</string>
+    <string name="transaksi_stok">Transaksi Stok</string>
+    <string name="riwayat_transaksi">Riwayat Transaksi</string>
+    <string name="logout">Logout</string>
+</resources>

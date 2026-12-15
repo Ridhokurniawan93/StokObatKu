@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+  <!-- Background Card -->
+  <path
+      android:fillColor="#E3F2FD"
+      android:pathData="M10,10h80v80h-80z"/>
+  <!-- Blister Strip Frame -->
+  <path
+      android:fillColor="#1E88E5"
+      android:pathData="M20,20h60v60h-60z"/>
+  <!-- Pill Slots -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M30,30m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"/>
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M70,30m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"/>
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M30,50m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"/>
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M70,50m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"/>
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M30,70m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"/>
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M70,70m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"/>
+</vector>

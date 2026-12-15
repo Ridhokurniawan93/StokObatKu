@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+  <!-- Background -->
+  <path
+      android:fillColor="#FFF3E0"
+      android:pathData="M10,10h80v80h-80z"/>
+  <!-- Bottle Cap -->
+  <path
+      android:fillColor="#E65100"
+      android:pathData="M38,15h24v10h-24z"/>
+  <!-- Bottle Body -->
+  <path
+      android:fillColor="#FB8C00"
+      android:pathData="M30,25h40v60C70,88 65,90 60,90h-20C35,90 30,88 30,85z"/>
+  <!-- Vitamin C Starburst Symbol -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M50,40L53,47L60,50L53,53L50,60L47,53L40,50L47,47Z"/>
+</vector>
